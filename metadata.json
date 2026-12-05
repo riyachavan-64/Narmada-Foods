@@ -1,0 +1,6 @@
+{
+  "name": "Narmada Food",
+  "description": "B2B product catalogue and enquiry website for fruit pulps, frozen fruits, fruit slices, berries and fruit powders for food manufacturers, distributors, and export customers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
