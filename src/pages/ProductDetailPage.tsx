@@ -285,34 +285,6 @@ export const ProductDetailPage: React.FC = () => {
         </div>
       </div>
 
-      {/* Related Category Products */}
-      {relatedProducts.length > 0 && (
-        <div className="space-y-6 pt-6 border-t border-[#E5DFD3]">
-          <div className="flex items-center justify-between">
-            <h3 className="text-xl font-bold font-serif text-[#1F6F4A]">
-              More Products from {group?.name.split('(')[0].trim() || 'This Category'}
-            </h3>
-            {group && (
-              <Link
-                to={`/products/${group.slug}`}
-                className="text-xs font-semibold text-[#1F6F4A] hover:text-[#4E9A6E] flex items-center gap-1"
-              >
-                <span>View All ({groupProductsCount(product.groupSlug)})</span>
-                <ArrowRight className="w-3.5 h-3.5" />
-              </Link>
-            )}
-          </div>
-
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
-            {relatedProducts.map((relProduct) => (
-              <ProductCard
-                key={relProduct.id}
-                product={relProduct}
-              />
-            ))}
-          </div>
-        </div>
-      )}
     </div>
   );
 };
