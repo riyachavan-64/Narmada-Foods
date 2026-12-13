@@ -2,14 +2,14 @@ import { SiteConfig } from '../types';
 
 export const siteConfig: SiteConfig = {
   name: 'Narmada Food',
-  tagline: 'Premium Fruit Pulps, Frozen Slices & Natural Ingredients for Global Food Industry',
+  tagline: 'Fresh and Processed Fruit and Vegetable Products',
   contact: {
     phone: '+919130097387',
     phoneDisplay: '+91 91300 97387',
     whatsapp: '919130097387',
     whatsappDisplay: '+91 91300 97387',
-    address: 'Narmada Food Processing Park, National Highway 48 Corridor, Bharuch / Vadodara Region, Gujarat 392001, India',
-    facilityAddress: 'Pune, Maharashtra, India',
+    email: 'info@narmadafoods.in',
+    facilityAddress: 'Plot No 21,22, Kelawade, Bhor, Pune - 412205',
     workingHours: 'Mon – Sat: 9:00 AM – 6:30 PM (IST) | Export Desk: 24/7 Response'
   },
   navigation: [

@@ -1,6 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { Phone, MapPin, MessageCircle, ShieldCheck, Snowflake, Truck } from 'lucide-react';
+import { Phone, Mail, MapPin, MessageCircle, ShieldCheck, Snowflake, Truck } from 'lucide-react';
 import { siteConfig } from '../data/siteConfig';
 import { productGroups } from '../data/productGroups';
 
@@ -98,7 +98,7 @@ export const Footer: React.FC = () => {
           {/* Col 4: Contact & B2B Desk (Mobile Only) */}
           <div>
             <h4 className="text-sm font-semibold tracking-wider uppercase text-[#F4A83A] mb-4">
-              Contact Us (Mobile)
+              Contact Us 
             </h4>
             <div className="space-y-3 text-xs text-white/85">
               <div className="flex items-start gap-2">
@@ -131,6 +131,13 @@ export const Footer: React.FC = () => {
               >
                 <Phone className="w-3.5 h-3.5" />
                 <span>Call Mobile</span>
+              </a>
+              <a
+                href={`mailto:${siteConfig.contact.email}`}
+                className="w-full py-2 px-3 bg-white/10 hover:bg-white/20 text-white font-bold text-xs rounded uppercase tracking-wider transition-colors text-center flex items-center justify-center gap-1.5 border border-white/20"
+              >
+                <Mail className="w-3.5 h-3.5 text-[#F4A83A]" />
+                <span>Email Us</span>
               </a>
             </div>
           </div>

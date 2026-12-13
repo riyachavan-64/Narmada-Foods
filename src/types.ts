@@ -66,7 +66,7 @@ export interface SiteConfig {
     phoneDisplay: string;
     whatsapp: string;
     whatsappDisplay: string;
-    address: string;
+    email: string;
     facilityAddress: string;
     workingHours: string;
   };

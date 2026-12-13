@@ -4,6 +4,7 @@ import { siteConfig } from '../data/siteConfig';
 import {
   MapPin,
   Phone,
+  Mail, 
   MessageCircle,
   Clock
 } from 'lucide-react';
@@ -51,6 +52,24 @@ export const ContactPage: React.FC = () => {
             </div>
           </div>
 
+          <div className="flex items-start gap-3">
+            <div className="w-9 h-9 rounded-full bg-[#1F6F4A]/10 text-[#1F6F4A] flex items-center justify-center flex-shrink-0 mt-0.5">
+              <Mail className="w-4 h-4" />
+            </div>
+            <div>
+              <span className="font-bold text-[#1F6F4A] block">Company Email:</span>
+              <a
+                href={`mailto:${siteConfig.contact.email}`}
+                className="text-[#1F6F4A] hover:underline font-bold text-sm sm:text-base block mt-0.5 break-all"
+              >
+                {siteConfig.contact.email}
+              </a>
+              <span className="text-xs text-[#2B2B2B]/70 block mt-0.5">
+                Write to us directly via email.
+              </span>
+            </div>
+          </div>
+          
           <div className="flex items-start gap-3">
             <div className="w-9 h-9 rounded-full bg-[#1F6F4A]/10 text-[#1F6F4A] flex items-center justify-center flex-shrink-0 mt-0.5">
               <MessageCircle className="w-4 h-4" />
