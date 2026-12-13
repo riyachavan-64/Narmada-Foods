@@ -4,7 +4,7 @@ export const siteConfig: SiteConfig = {
   name: 'Narmada Food',
   tagline: 'Premium Fruit Pulps, Frozen Slices & Natural Ingredients for Global Food Industry',
   contact: {
-    phone: '+910130097387',
+    phone: '+919130097387',
     phoneDisplay: '+91 91300 97387',
     whatsapp: '919130097387',
     whatsappDisplay: '+91 91300 97387',
