@@ -36,25 +36,24 @@ export const Header: React.FC = () => {
       </div>
 
       {/* Main Navigation Bar */}
-      <div className="max-w-7xl mx-auto px-4 sm:px-8 py-3 sm:py-4 flex items-center justify-between">
-        {/* Brand Logo - Preserved Exactly from Uploaded Image */}
-        <Link to="/" className="flex items-center gap-3 group focus:outline-hidden" title="Narmada Foods Home">
-          <div className="h-[80px] flex items-center">
+      <div className="max-w-7xl mx-auto px-4 sm:px-8 py-2 flex items-center justify-between gap-3">
+        {/* Brand Logo - Preserved Exactly from Uploaded Image (tightly framed for readability) */}
+        <Link to="/" className="flex items-center flex-shrink-0 group focus:outline-hidden" title="Narmada Foods Home">
+          <div className="relative overflow-hidden h-14 sm:h-[72px] lg:h-[80px] xl:h-[120px] aspect-[1428/538] bg-[#FBF7F0]">
             <img
               src="/images/logo/narmada-food-logo.png"
               alt="Narmada Food"
-              style={{ width: '250px', height: '80px' }}
-              className="object-contain"
+              className="absolute max-w-none w-[112.04%] h-[115.61%] left-[-10.64%] top-[-6.51%] mix-blend-multiply contrast-[1.02]"
               loading="eager"
             />
           </div>
         </Link>
 
         {/* Desktop Navigation Links */}
-        <nav className="hidden lg:flex items-center gap-7">
+        <nav className="hidden lg:flex items-center lg:gap-3.5 xl:gap-6">
           <Link
             to="/"
-            className={`text-sm font-medium transition-colors hover:text-[#1F6F4A] ${
+            className={`lg:text-[13px] xl:text-sm font-medium whitespace-nowrap transition-colors hover:text-[#1F6F4A] ${
               isActive('/') ? 'text-[#1F6F4A] font-semibold border-b-2 border-[#1F6F4A] pb-1' : 'text-[#2B2B2B]'
             }`}
           >
@@ -69,7 +68,7 @@ export const Header: React.FC = () => {
           >
             <Link
               to="/products"
-              className={`flex items-center gap-1 text-sm font-medium transition-colors hover:text-[#1F6F4A] ${
+              className={`flex items-center gap-1 lg:text-[13px] xl:text-sm font-medium whitespace-nowrap transition-colors hover:text-[#1F6F4A] ${
                 isActive('/products') ? 'text-[#1F6F4A] font-semibold border-b-2 border-[#1F6F4A] pb-1' : 'text-[#2B2B2B]'
               }`}
             >
@@ -107,7 +106,7 @@ export const Header: React.FC = () => {
 
           <Link
             to="/about"
-            className={`text-sm font-medium transition-colors hover:text-[#1F6F4A] ${
+            className={`lg:text-[13px] xl:text-sm font-medium whitespace-nowrap transition-colors hover:text-[#1F6F4A] ${
               isActive('/about') ? 'text-[#1F6F4A] font-semibold border-b-2 border-[#1F6F4A] pb-1' : 'text-[#2B2B2B]'
             }`}
           >
@@ -116,7 +115,7 @@ export const Header: React.FC = () => {
 
           <Link
             to="/quality"
-            className={`text-sm font-medium transition-colors hover:text-[#1F6F4A] ${
+            className={`lg:text-[13px] xl:text-sm font-medium whitespace-nowrap transition-colors hover:text-[#1F6F4A] ${
               isActive('/quality') ? 'text-[#1F6F4A] font-semibold border-b-2 border-[#1F6F4A] pb-1' : 'text-[#2B2B2B]'
             }`}
           >
@@ -125,7 +124,7 @@ export const Header: React.FC = () => {
 
           <Link
             to="/contact"
-            className={`text-sm font-medium transition-colors hover:text-[#1F6F4A] ${
+            className={`lg:text-[13px] xl:text-sm font-medium whitespace-nowrap transition-colors hover:text-[#1F6F4A] ${
               isActive('/contact') || isActive('/contact-us') ? 'text-[#1F6F4A] font-semibold border-b-2 border-[#1F6F4A] pb-1' : 'text-[#2B2B2B]'
             }`}
           >
@@ -134,10 +133,10 @@ export const Header: React.FC = () => {
         </nav>
 
         {/* Desktop Quick Action Buttons (Mobile Contact Only) */}
-        <div className="hidden sm:flex items-center gap-3">
+        <div className="hidden sm:flex items-center gap-2 xl:gap-3 flex-shrink-0">
           <a
             href={`tel:${siteConfig.contact.phone}`}
-            className="flex items-center gap-1.5 px-3.5 py-2 text-xs font-semibold text-[#1F6F4A] border border-[#1F6F4A]/30 rounded-md hover:bg-[#1F6F4A]/5 transition-colors"
+            className="flex items-center gap-1.5 px-2.5 xl:px-3.5 py-2 text-xs font-semibold whitespace-nowrap text-[#1F6F4A] border border-[#1F6F4A]/30 rounded-md hover:bg-[#1F6F4A]/5 transition-colors"
             title="Call Mobile"
           >
             <Phone className="w-3.5 h-3.5 text-[#1F6F4A]" />
@@ -148,7 +147,7 @@ export const Header: React.FC = () => {
             href={`https://wa.me/${siteConfig.contact.whatsapp}?text=${encodeURIComponent('Hello Narmada Foods, I would like to inquire about your fruit products.')}`}
             target="_blank"
             rel="noopener noreferrer"
-            className="flex items-center gap-1.5 px-4 py-2 text-xs font-bold uppercase tracking-wider text-white bg-[#1F6F4A] hover:bg-[#185539] active:scale-[0.98] rounded-md transition-all shadow-xs"
+            className="flex items-center gap-1.5 px-3 xl:px-4 py-2 text-xs font-bold uppercase tracking-wider whitespace-nowrap text-white bg-[#1F6F4A] hover:bg-[#185539] active:scale-[0.98] rounded-md transition-all shadow-xs"
             title="Chat directly on WhatsApp"
           >
             <MessageCircle className="w-4 h-4 text-[#F4A83A]" />

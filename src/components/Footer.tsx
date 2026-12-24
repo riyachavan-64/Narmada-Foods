@@ -12,13 +12,15 @@ export const Footer: React.FC = () => {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-10 pb-12 border-b border-white/15">
           {/* Col 1: Brand & Identity */}
           <div className="lg:col-span-2 space-y-4">
-            <Link to="/" className="inline-block bg-white p-2.5 rounded-md shadow-xs">
-              <img
-                src="/images/logo/narmada-food-logo.png"
-                alt="Narmada Food"
-                className="h-12 w-auto object-contain"
-                loading="lazy"
-              />
+            <Link to="/" className="inline-block bg-[#FBF7F0] p-2 rounded-md shadow-xs">
+              <div className="relative overflow-hidden h-[76px] sm:h-[96px] aspect-[1428/538] bg-[#FBF7F0]">
+                <img
+                  src="/images/logo/narmada-food-logo.png"
+                  alt="Narmada Food"
+                  className="absolute max-w-none w-[112.04%] h-[115.61%] left-[-10.64%] top-[-6.51%] mix-blend-multiply contrast-[1.02]"
+                  loading="lazy"
+                />
+              </div>
             </Link>
             <p className="text-sm text-white/80 leading-relaxed max-w-md">
               Narmada Foods is an Indian B2B processor and global exporter of single-origin tropical fruit pulps, Individually Quick Frozen (IQF) fruit slices, premium berries, and 100% natural fruit powders.
