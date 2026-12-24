@@ -72,7 +72,7 @@ export const HomePage: React.FC = () => {
                 </a>
 
                 <a
-                  href={`https://wa.me/${siteConfig.contact.whatsapp}?text=${encodeURIComponent('Hello Narmada Food, I would like to enquire about your fruit products.')}`}
+                  href={`https://wa.me/${siteConfig.contact.whatsapp}?text=${encodeURIComponent('Hello Narmada Foods, I would like to enquire about your fruit products.')}`}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="w-full sm:w-auto inline-flex items-center justify-center gap-1.5 px-4 py-3.5 text-sm font-semibold text-white/90 hover:text-white border border-white/30 hover:border-white/60 rounded-md transition-colors"

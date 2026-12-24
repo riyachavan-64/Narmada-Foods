@@ -77,7 +77,7 @@ export const ContactPage: React.FC = () => {
             <div>
               <span className="font-bold text-[#1F6F4A] block">WhatsApp Mobile Desk:</span>
               <a
-                href={`https://wa.me/${siteConfig.contact.whatsapp}?text=${encodeURIComponent('Hello Narmada Food, I would like to inquire about your fruit products.')}`}
+                href={`https://wa.me/${siteConfig.contact.whatsapp}?text=${encodeURIComponent('Hello Narmada Foods, I would like to inquire about your fruit products.')}`}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="font-bold text-[#F4A83A] hover:underline block mt-0.5"
@@ -110,7 +110,7 @@ export const ContactPage: React.FC = () => {
           </a>
 
           <a
-            href={`https://wa.me/${siteConfig.contact.whatsapp}?text=${encodeURIComponent('Hello Narmada Food, I would like to inquire about your fruit products.')}`}
+            href={`https://wa.me/${siteConfig.contact.whatsapp}?text=${encodeURIComponent('Hello Narmada Foods, I would like to inquire about your fruit products.')}`}
             target="_blank"
             rel="noopener noreferrer"
             className="flex-1 py-3 px-4 bg-[#1F6F4A] hover:bg-[#185539] text-white text-xs font-semibold rounded-md flex items-center justify-center gap-2 transition-colors"

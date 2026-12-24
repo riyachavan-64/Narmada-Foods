@@ -145,7 +145,7 @@ export const Header: React.FC = () => {
           </a>
 
           <a
-            href={`https://wa.me/${siteConfig.contact.whatsapp}?text=${encodeURIComponent('Hello Narmada Food, I would like to inquire about your fruit products.')}`}
+            href={`https://wa.me/${siteConfig.contact.whatsapp}?text=${encodeURIComponent('Hello Narmada Foods, I would like to inquire about your fruit products.')}`}
             target="_blank"
             rel="noopener noreferrer"
             className="flex items-center gap-1.5 px-4 py-2 text-xs font-bold uppercase tracking-wider text-white bg-[#1F6F4A] hover:bg-[#185539] active:scale-[0.98] rounded-md transition-all shadow-xs"

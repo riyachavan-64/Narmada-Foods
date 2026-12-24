@@ -34,7 +34,7 @@ export const ProductDetailPage: React.FC = () => {
     setImgSrc('/images/products/product-placeholder.jpg');
   };
 
-  const whatsappMsg = `Hello Narmada Food, I am inquiring about industrial bulk procurement and technical specs for ${product.name} (${product.botanicalName}). Please share commercial terms and COA.`;
+  const whatsappMsg = `Hello Narmada Foods, I am inquiring about industrial bulk procurement and technical specs for ${product.name} (${product.botanicalName}). Please share commercial terms and COA.`;
 
   const relatedProducts = getProductsByGroup(product.groupSlug)
     .filter((p) => p.id !== product.id)

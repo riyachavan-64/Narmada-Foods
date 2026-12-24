@@ -114,7 +114,7 @@ export const Footer: React.FC = () => {
               <div className="flex items-center gap-2">
                 <MessageCircle className="w-4 h-4 text-[#F4A83A] flex-shrink-0" />
                 <a
-                  href={`https://wa.me/${siteConfig.contact.whatsapp}?text=${encodeURIComponent('Hello Narmada Food, I am interested in your fruit products.')}`}
+                  href={`https://wa.me/${siteConfig.contact.whatsapp}?text=${encodeURIComponent('Hello Narmada Foods, I am interested in your fruit products.')}`}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="hover:text-white font-semibold text-[#F4A83A] underline"
