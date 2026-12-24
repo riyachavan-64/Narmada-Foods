@@ -88,7 +88,7 @@ export const HomePage: React.FC = () => {
               <div className="relative rounded-2xl overflow-hidden shadow-2xl border-4 border-white/20 bg-[#164e34]">
                 <img
                   src="/images/hero/hero-fruit-showcase.jpg"
-                  alt="Narmada Food Fruit Processing &amp; Ingredients"
+                  alt="Narmada Foods Fruit Processing &amp; Ingredients"
                   className="w-full h-auto object-cover max-h-[460px]"
                   loading="eager"
                 />
@@ -276,7 +276,7 @@ export const HomePage: React.FC = () => {
               </a>
 
               <a
-                href={`https://wa.me/${siteConfig.contact.whatsapp}?text=${encodeURIComponent('Hello Narmada Food team, I want to enquire about your products.')}`}
+                href={`https://wa.me/${siteConfig.contact.whatsapp}?text=${encodeURIComponent('Hello Narmada Foods team, I want to enquire about your products.')}`}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-full py-3 px-4 text-xs font-semibold text-center text-white bg-white/10 hover:bg-white/20 border border-white/30 rounded-md transition-colors flex items-center justify-center gap-2"

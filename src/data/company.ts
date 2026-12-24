@@ -2,13 +2,13 @@ import { CompanyInfo } from '../types';
 
 export const companyData: CompanyInfo = {
   name: 'Narmada Food',
-  legalName: 'Narmada Food Products Pvt. Ltd.',
+  legalName: 'Narmada Foods Products Pvt. Ltd.',
   tagline: 'Pure Fruit Ingredients for Global Industry',
   established: 'Dedicated B2B Fruit Processing & Cold-Chain Exporter',
   mission: 'To deliver nature’s finest fruits in their unadulterated state to global food manufacturers, ice cream makers, and industrial processors through world-class processing and cold-chain reliability.',
   vision: 'To be the trusted global ingredient partner of choice for leading food brands, known for unwavering quality consistency, ethical farm partnerships, and sustainable agricultural stewardship.',
   overview: [
-    'Narmada Food is a premier Indian manufacturer and exporter specializing in high-grade tropical fruit pulps, Individually Quick Frozen (IQF) fruit slices, berries, and dehydrated fruit powders.',
+    'Narmada Foods is a premier Indian manufacturer and exporter specializing in high-grade tropical fruit pulps, Individually Quick Frozen (IQF) fruit slices, berries, and dehydrated fruit powders.',
     'We bridge the gap between conscientious farm cultivation and high-throughput industrial food manufacturing. Our integrated infrastructure encompasses state-of-the-art IQF tunnels, aseptic sterilizers, automated optical sorters, and deep sub-zero cold storage facilities maintaining an uninterrupted cold chain at -18°C to -25°C.'
   ],
   infrastructure: [

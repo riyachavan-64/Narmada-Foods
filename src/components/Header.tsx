@@ -38,7 +38,7 @@ export const Header: React.FC = () => {
       {/* Main Navigation Bar */}
       <div className="max-w-7xl mx-auto px-4 sm:px-8 py-3 sm:py-4 flex items-center justify-between">
         {/* Brand Logo - Preserved Exactly from Uploaded Image */}
-        <Link to="/" className="flex items-center gap-3 group focus:outline-hidden" title="Narmada Food Home">
+        <Link to="/" className="flex items-center gap-3 group focus:outline-hidden" title="Narmada Foods Home">
           <div className="h-[80px] flex items-center">
             <img
               src="/images/logo/narmada-food-logo.png"

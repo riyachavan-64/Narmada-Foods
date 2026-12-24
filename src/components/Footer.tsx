@@ -21,7 +21,7 @@ export const Footer: React.FC = () => {
               />
             </Link>
             <p className="text-sm text-white/80 leading-relaxed max-w-md">
-              Narmada Food is an Indian B2B processor and global exporter of single-origin tropical fruit pulps, Individually Quick Frozen (IQF) fruit slices, premium berries, and 100% natural fruit powders.
+              Narmada Foods is an Indian B2B processor and global exporter of single-origin tropical fruit pulps, Individually Quick Frozen (IQF) fruit slices, premium berries, and 100% natural fruit powders.
             </p>
             <div className="pt-2 text-xs text-white/70 space-y-1">
               <p className="flex items-center gap-2">
@@ -146,7 +146,7 @@ export const Footer: React.FC = () => {
         {/* Bottom Bar & Disclaimer */}
         <div className="pt-8 flex flex-col md:flex-row items-center justify-between gap-4 text-xs text-white/70">
           <p>
-            &copy; {new Date().getFullYear()} Narmada Food Products Pvt. Ltd. All rights reserved.
+            &copy; {new Date().getFullYear()} Narmada Foods Products Pvt. Ltd. All rights reserved.
           </p>
           <div className="text-center md:text-right text-[11px] text-white/60">
             <span className="font-semibold text-white/80">B2B Industrial Notice:</span> This is an institutional catalogue for food processors, manufacturers, and importers. We do not sell retail or direct-to-consumer.

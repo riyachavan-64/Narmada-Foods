@@ -24,7 +24,7 @@ export const FloatingWhatsApp: React.FC = () => {
         href={`https://wa.me/${siteConfig.contact.whatsapp}?text=${encodeURIComponent('Hello Narmada Food, I would like to inquire about B2B fruit procurement.')}`}
         target="_blank"
         rel="noopener noreferrer"
-        aria-label="Chat with Narmada Food Export Desk on WhatsApp"
+        aria-label="Chat with Narmada Foods Export Desk on WhatsApp"
         className="w-13 h-13 rounded-full bg-[#25D366] hover:bg-[#20bd5a] text-white flex items-center justify-center shadow-xl hover:scale-105 transition-all focus:outline-hidden focus:ring-4 focus:ring-[#25D366]/40"
       >
         <MessageCircle className="w-7 h-7" />
